@@ -1,0 +1,78 @@
+{
+  "Avion Visa Infinite": {
+    "tier": 1,
+    "student_option": false
+  },
+  "Avion Visa Infinite Privilege": {
+    "tier": 0,
+    "student_option": false
+  },
+  "Avion Visa Platinum": {
+    "tier": 2,
+    "student_option": true
+  },
+  "British Airways Visa Infinite": {
+    "tier": 1,
+    "student_option": false
+  },
+  "CB Preferred World Elite": {
+    "tier": 1,
+    "student_option": false
+  },
+  "Cash Back Mastercard": {
+    "tier": 3,
+    "student_option": true
+  },
+  "Cathay Pacific Visa Platinum": {
+    "tier": 1,
+    "student_option": false
+  },
+  "ION Visa": {
+    "tier": 3,
+    "student_option": true
+  },
+  "ION+ Visa": {
+    "tier": 2,
+    "student_option": true
+  },
+  "More Rewards RBC Visa": {
+    "tier": 4,
+    "student_option": true
+  },
+  "More Rewards Visa Infinite": {
+    "tier": 1,
+    "student_option": false
+  },
+  "RBC Visa Platinum (No Fee)": {
+    "tier": 4,
+    "student_option": true
+  },
+  "RateAdvantage Visa": {
+    "tier": 4,
+    "student_option": true
+  },
+  "Rewards+ Visa": {
+    "tier": 4,
+    "student_option": true
+  },
+  "U.S. Dollar Visa Gold": {
+    "tier": 2,
+    "student_option": false
+  },
+  "Visa Classic Low Rate": {
+    "tier": 4,
+    "student_option": true
+  },
+  "WestJet RBC Mastercard": {
+    "tier": 3,
+    "student_option": true
+  },
+  "WestJet RBC World Elite": {
+    "tier": 1,
+    "student_option": false
+  },
+  "moi RBC Visa": {
+    "tier": 4,
+    "student_option": true
+  }
+}

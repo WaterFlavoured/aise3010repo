@@ -1,0 +1,16 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.swp
+.venv/
+venv/
+env/
+.gradio/
+results/
+data/
+Feature_Engineering_Credit_Card_Dataset.csv
